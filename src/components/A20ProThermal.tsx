@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { DeviceColor } from '../types/iphone';
 import { Cpu, Flame, Gauge, Activity, ShieldAlert, Zap } from 'lucide-react';
+import chipImage from '../assets/images/a20_pro_chipset_thermal_1793686859859.jpg';
 
 interface A20ProThermalProps {
   currentColor: DeviceColor;
@@ -9,8 +10,6 @@ interface A20ProThermalProps {
 export const A20ProThermal: React.FC<A20ProThermalProps> = ({ currentColor }) => {
   const [workloadLevel, setWorkloadLevel] = useState<number>(85); // 0 to 100%
   const [coolingMode, setCoolingMode] = useState<'vapor' | 'conventional'>('vapor');
-
-  const chipImage = '/src/assets/images/a20_pro_chipset_thermal_1793686859859.jpg';
 
   // Calculate dynamic temperatures and sustained performance based on workload
   const a20Temp = coolingMode === 'vapor' 
@@ -50,11 +49,14 @@ export const A20ProThermal: React.FC<A20ProThermalProps> = ({ currentColor }) =>
             <div className="relative rounded-2xl overflow-hidden border border-white/10">
               <img
                 src={chipImage}
-                alt="Apple A20 Pro Chip with Vapor Chamber Architecture"
+                alt="Apple A20 Pro Chip with Vapor Chamber Architecture (AI 생성 이미지)"
                 className="w-full h-64 sm:h-80 object-cover"
                 referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute top-3 right-3 px-2 py-0.5 rounded bg-black/75 border border-white/15 text-[10px] font-mono text-neutral-300 backdrop-blur-sm">
+                AI 생성 이미지
+              </div>
               <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-mono">
                 <span className="text-white font-semibold">TSMC N2 (2nm) APL1W20</span>
                 <span className="text-emerald-400 font-bold">+50% Memory Bandwidth</span>

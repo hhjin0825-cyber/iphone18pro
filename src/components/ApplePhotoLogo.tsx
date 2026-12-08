@@ -1,6 +1,8 @@
 import React, { useId } from 'react';
 import { DeviceColorKey } from '../types/iphone';
 
+const APPLE_LOGO_SRC = `${import.meta.env.BASE_URL}assets/aistudio/image_932e7ca7.png`;
+
 interface ApplePhotoLogoProps {
   colorKey?: DeviceColorKey;
   variant?: '3d-mirror' | 'flat';
@@ -97,7 +99,7 @@ export const ApplePhotoLogo: React.FC<ApplePhotoLogoProps> = ({
           >
             <rect x="0" y="0" width="152" height="185" fill="#000000" />
             <image
-              href="/assets/aistudio/image_932e7ca7.png"
+              href={APPLE_LOGO_SRC}
               x="-90"
               y="-76"
               width="323"
@@ -141,7 +143,7 @@ export const ApplePhotoLogo: React.FC<ApplePhotoLogoProps> = ({
         >
           <rect x="0" y="0" width="152" height="185" fill="#000000" />
           <image
-            href="/assets/aistudio/image_932e7ca7.png"
+            href={APPLE_LOGO_SRC}
             x="-90"
             y="-76"
             width="323"
@@ -226,7 +228,7 @@ export const ApplePhotoLogo: React.FC<ApplePhotoLogoProps> = ({
 
       {/* 5. Physical 3D Specular Bevel Rim & Edge Highlight from Uploaded Photo */}
       <image
-        href="/assets/aistudio/image_932e7ca7.png"
+        href={APPLE_LOGO_SRC}
         x="-90"
         y="-76"
         width="323"

@@ -13,8 +13,6 @@ export const CameraApertureSimulator: React.FC<CameraApertureSimulatorProps> = (
   const [isVerifyingPixelSignature, setIsVerifyingPixelSignature] = useState(false);
   const [hasVerified, setHasVerified] = useState(false);
 
-  const cameraMacroImg = '/src/assets/images/iphone18_camera_aperture_1793686859667.jpg';
-
   // Calculate optical properties based on aperture
   // ƒ/1.48 -> max bokeh (blur 12px), max light intake (+340%)
   // ƒ/4.80 -> zero bokeh (blur 0px), deep sharpness

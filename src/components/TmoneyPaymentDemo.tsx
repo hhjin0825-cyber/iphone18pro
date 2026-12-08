@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { DeviceColor } from '../types/iphone';
 import { CreditCard, Wifi, CheckCircle2, RotateCcw, ShieldCheck, Zap } from 'lucide-react';
+import transitImage from '../assets/images/apple_pay_tmoney_transit_1793686860335.jpg';
 
 interface TmoneyPaymentDemoProps {
   currentColor: DeviceColor;
@@ -11,8 +12,6 @@ export const TmoneyPaymentDemo: React.FC<TmoneyPaymentDemoProps> = ({ currentCol
   const [isTagging, setIsTagging] = useState<boolean>(false);
   const [lastTaggedMessage, setLastTaggedMessage] = useState<string>('강남역 2호선 개찰구 대기 중');
   const [tagStatus, setTagStatus] = useState<'idle' | 'success'>('idle');
-
-  const transitImage = '/src/assets/images/apple_pay_tmoney_transit_1793686860335.jpg';
 
   const handleTransitTap = () => {
     if (balance < 1400) {
@@ -65,11 +64,14 @@ export const TmoneyPaymentDemo: React.FC<TmoneyPaymentDemoProps> = ({ currentCol
             <div className="relative rounded-2xl overflow-hidden border border-white/10">
               <img
                 src={transitImage}
-                alt="Apple Pay T-money in Seoul Metro"
+                alt="Apple Pay T-money in Seoul Metro (AI 생성 이미지)"
                 className="w-full h-64 sm:h-80 object-cover"
                 referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute top-3 right-3 px-2 py-0.5 rounded bg-black/75 border border-white/15 text-[10px] font-mono text-neutral-300 backdrop-blur-sm">
+                AI 생성 이미지
+              </div>
               <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-mono">
                 <span className="text-white font-semibold">수도권 전철 &amp; 전국 시내버스 100% 호환</span>
                 <span className="text-emerald-400 font-bold">MIE Hardware Security</span>
